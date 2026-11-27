@@ -1,0 +1,5 @@
+1. ZIP unter Windows entpacken. index.html per Doppelklick fuer manuelle Suche testen.
+2. Den gesamten Ordnerinhalt auf einem HTTPS-Webserver bereitstellen (z.B. eigener Webserver oder statisches Hosting).
+3. HTTPS-Adresse in Safari auf dem iPhone aufrufen. Teilen > Zum Home-Bildschirm.
+4. Kennzeichen moeglichst bildfuellend fotografieren. Erkannten Text gegebenenfalls korrigieren.
+Testversion: begrenzte Datenbank, keine Live-Erkennung. OCR laedt Bibliothek und Sprachmodelle aus dem Internet; Fotos werden lokal verarbeitet. Offline ist nur die manuelle Suche nach erfolgreicher Zwischenspeicherung vorgesehen. Nicht auf einem iPhone getestet.
